@@ -16,3 +16,4 @@ https://html.spec.whatwg.org/dev/introduction.html
 2.3 W3C: „Web Content Accessibility Guidelines (WCAG) 2.2“. https://www.w3.org/TR/WCAG22/
 2.4 MDN Web Docs: „What is JavaScript?“. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript
 2.5 MDN Web Docs: „Clipboard: writeText() method“. https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText
+2.6 MDN WEB Docs: "Document Objekt Model" https://developer.mozilla.org/de/docs/Web/API/Document_Object_Model
