@@ -19,3 +19,7 @@ https://html.spec.whatwg.org/dev/introduction.html
 2.6 MDN WEB Docs: "Document Objekt Model" https://developer.mozilla.org/de/docs/Web/API/Document_Object_Model
 2.7 Json.org: "Einfuehrung in JSON" https://www.json.org/json-de.html
 2.8 MDN Web Docs: „Window: localStorage property“. https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+2.9 Arithmeum uni-bonn: "Babbage Difference Engine (Replik)" https://www.arithmeum.uni-bonn.de/sammlungen/rechnen-einst/objekt.html?tx_arithinventory[object]=1619
+3 hnf: "Charles Babbage (1791-1871) " https://www.hnf.de/dauerausstellung/ausstellungsbereiche/galerie-der-pioniere/charles-babbage-1791-1871.html
+3.1 Computer History Museum: „A Brief History: Babbage Engine“. https://www.computerhistory.org/babbage/history/
+3.2 Computer History Museum: "Ada Lovelace" https://www.computerhistory.org/babbage/adalovelace/
